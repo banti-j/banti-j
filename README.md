@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://github.com/banti-j.png" width="145" height="145" alt="Banti Joarder's GitHub profile photo" />
+# Hey, I'm Banti Joarder 👋
 
-# Banti Joarder
-
-### Software Developer | Java • Go • JavaScript • Python • AI/LLM
+### Software Developer | Java · JavaScript · Python · AI/LLM · Oracle Fusion SCM
 
 Building practical applications, exploring modern technologies, and learning by doing.
 
