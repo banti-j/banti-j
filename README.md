@@ -1,378 +1,155 @@
-# Hi, I'm Banti Joarder
-
-### 💻 Software Developer | Python • Java • JavaScript • Next.js • Oracle Fusion SCM • AI 
-
-I'm a **B.Tech graduate in Electronics & Communication Engineering** with a strong interest in **software development, cloud technologies, enterprise applications, and AI-powered solutions**.
-
-I enjoy building practical applications, learning modern technologies, and turning ideas into real-world projects.
-
----
-
-## 🚀 About Me
-
-* 🎓 B.Tech in Electronics & Communication Engineering
-* 💻 Passionate about **Software Development**
-* ☕ Interested in **Java & JavaScript**
-* 🌐 Building modern and responsive web applications
-* ⚛️ Learning **React.js & Next.js**
-* 🟢 Exploring **Node.js & Full-Stack Development**
-* ☁️ Exploring **AWS & Cloud Technologies**
-* 🔗 Working with **REST APIs & integrations**
-* 🏢 Developing hands-on knowledge of **Oracle Fusion Cloud SCM**
-* 🤖 Exploring **AI, LLM & RAG applications**
-* 📚 Learning through hands-on projects and experimentation
-* 🚀 Interested in building scalable and practical software solutions
-
----
-
-# 🛠️ Tech Stack
-
-## 💻 Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-
----
-
-## 🌐 Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-
----
-
-## 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-
----
-
-## ☁️ Cloud & Development Tools
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-
----
-
-# 🤖 AI / Data
-
-I'm interested in building practical AI-powered applications involving **document understanding, information retrieval, semantic search, and LLM-based workflows**.
-
-### Technologies & Concepts
-
-* 🧠 RAG Applications
-* 🤖 LLM Applications
-* 📄 OCR & Document Processing
-* 🔎 Semantic Search
-* 🧩 Vector Search
-* 🔤 Sentence Transformers
-* 🗃️ ChromaDB
-* 🦙 Ollama
-* ⚡ FastAPI
-* 🎨 Streamlit
-
----
-
-# 🏢 Oracle Fusion Cloud SCM
-
-I'm developing practical knowledge of **Oracle Fusion Cloud Applications**, particularly in **Supply Chain Management**.
-
-### 📦 SCM Areas
-
-* Inventory Management
-* Manufacturing
-* Procurement
-* Order Management
-
-### 📊 Oracle Cloud Technologies
-
-* OTBI
-* Oracle Integration Cloud (OIC)
-* REST APIs
-* Application Composer
-* Groovy Scripting
-* Oracle AI Agent Studio
-* Redwood UX
-
-### 🔗 My Oracle SCM Learning Path
-
-```text
-                 Oracle Fusion Cloud SCM
-                           │
-          ┌────────────────┼────────────────┐
-          │                │                │
-      Inventory       Manufacturing     Procurement
-          │                │                │
-          └────────────────┼────────────────┘
-                           │
-                    Order Management
-                           │
-              ┌────────────┼────────────┐
-              │            │            │
-             OTBI         OIC       REST APIs
-              │            │            │
-              └────────────┼────────────┘
-                           │
-                 Application Composer
-                           │
-                    Groovy Scripting
-                           │
-                  AI Agent Studio
-                           │
-                      Redwood UX
-```
-
-I'm particularly interested in combining:
-
-> **Enterprise Applications + Cloud + Automation + AI**
-
----
-
-# ⭐ Featured Projects
-
-## 🤖 AI Knowledge Assistant
-
-An AI-powered knowledge assistant focused on **document understanding, semantic retrieval, and question answering**.
-
-### 🛠️ Technologies
-
-`Python` `RAG` `LLM` `Vector Search` `AI`
-
-### ✨ Highlights
-
-* 📄 Document-based knowledge retrieval
-* 🔎 Semantic search
-* 🤖 AI-powered question answering
-* 🧠 Context-aware information retrieval
-* 🗃️ Vector-based document search
-
----
-
-## 🩺 Medical Prescription OCR & LLM Review
-
-An AI-powered application focused on **extracting and analyzing information from medical prescription documents using OCR and LLM-based processing**.
-
-### 🛠️ Technologies
-
-`Python` `OCR` `LLM` `AI` `Document Processing`
-
-### ✨ Highlights
-
-* 📷 Image/document processing
-* 🔤 OCR-based text extraction
-* 🧠 AI-assisted analysis
-* 🤖 LLM-based review workflow
-* 📄 Structured document understanding
-
----
-
-## ✈️ Airline Management System
-
-A desktop-based airline management application developed to manage **flights, passengers, reservations, and booking operations**.
-
-### 🛠️ Technologies
-
-`Java` `Java Swing` `JDBC` `MySQL`
-
-### ✨ Features
-
-* ✈️ Flight management
-* 👤 Passenger management
-* 🎫 Booking operations
-* 🗄️ MySQL database integration
-* 🖥️ Java Swing desktop interface
-* 🔐 Database-driven application
-
----
-
-## 🏨 Hotel Management System
-
-A Java-based desktop application designed to manage common **hotel operations and customer services**.
-
-### 🛠️ Technologies
-
-`Java` `Java Swing` `JDBC` `MySQL`
-
-### ✨ Features
-
-* 👤 Customer management
-* 🛏️ Room management
-* 📅 Booking management
-* 🔑 Check-in / Check-out
-* 👨‍💼 Employee management
-* 🗄️ Database integration
-
----
-
-## 🎓 Edu Hub
-
-A responsive educational website focused on creating a **clean, modern, and user-friendly learning interface**.
-
-### 🛠️ Technologies
-
-`HTML` `CSS`
-
-### ✨ Highlights
-
-* 📱 Responsive design
-* 🎨 Clean user interface
-* 🧭 Simple navigation
-* 💻 Frontend development
-* 📚 Education-focused layout
-
----
-
-# 🧠 Other Projects
-
-## 🖼️ BIT MATCHING-Based Watermarking for Image Copyright Protection
-
-**Final Year Project**
-
-Implemented image watermarking techniques using **MATLAB and LSB-based watermarking** for image copyright protection.
-
-### 📊 Evaluation Metrics
-
-`PSNR` • `MSE` • `NC` • `SSIM`
-
-### 🔬 Key Areas
-
-* LSB-based watermarking
-* Image copyright protection
-* Image quality evaluation
-* MATLAB implementation
-* Watermark robustness analysis
-
----
-
-## 🌱 Plant Disease Detection
-
-A machine-learning and image-processing based application focused on identifying **plant diseases from images**.
-
-### 🛠️ Areas
-
-`Machine Learning` • `Image Processing` • `Python`
-
----
-
-## 🛒 Responsive E-Commerce Website
-
-A responsive e-commerce interface demonstrating **frontend development, responsive design, and user interface development**.
-
-### 🛠️ Areas
-
-`HTML` • `CSS` • `JavaScript` • `Responsive Design`
-
----
-
-# 📚 Currently Learning
-
-I'm continuously improving my development skills through hands-on projects.
-
-```text
-                 Java
-                   ↓
-          Advanced JavaScript
-                   ↓
-               React.js
-                   ↓
-               Next.js
-                   ↓
-               Node.js
-                   ↓
-        Full-Stack Development
-                   ↓
-             Cloud & DevOps
-                   ↓
-          AI / LLM Applications
-```
-
----
-
-# 🔥 GitHub Streak
-
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=banti-j&theme=tokyonight&hide_border=true"/>
+# Hey, I'm Banti Joarder 👋
+
+### Software Developer | Java · JavaScript · Python · AI/LLM · Oracle Fusion SCM
+
+*I enjoy turning ideas into useful applications and learning by building.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-banti--j-181717?style=flat-square&logo=github)](https://github.com/banti-j)
+![Profile Views](https://komarev.com/ghpvc/?username=banti-j&style=flat-square&color=blueviolet)
 
 </div>
 
 ---
 
-# 🎯 2026 Goals
+## 👩‍💻 About Me
 
-* 🚀 Build production-ready web applications
-* ☕ Strengthen Java and DSA
-* ⚛️ Improve React.js and Next.js skills
-* 🌐 Build full-stack applications
-* 🟢 Improve Node.js and backend development
-* ☁️ Strengthen AWS and cloud knowledge
-* 🔗 Build real-world REST API integrations
-* 🤖 Develop practical AI / LLM applications
-* 🏢 Deepen Oracle Fusion SCM expertise
-* 📊 Improve reporting and analytics skills
-* 📦 Publish high-quality and well-documented projects
-* 🌟 Contribute to open-source projects
+I'm a B.Tech graduate in Electronics & Communication Engineering with an interest in software development, web technologies, enterprise applications, and AI-powered solutions.
 
----
+- 🎓 B.Tech graduate — Electronics & Communication Engineering
+- 💻 Interested in building practical software applications
+- ☕ Exploring Java, JavaScript, and backend development
+- 🌐 Building responsive web experiences
+- ⚛️ Learning React.js and Next.js
+- 🤖 Exploring LLMs, RAG, OCR, and document processing
+- ☁️ Learning cloud technologies and API integrations
+- 🏢 Developing hands-on knowledge of Oracle Fusion Cloud SCM
 
-# 💡 What I'm Interested In
+## 🧰 Tech Stack
 
-```text
-        Software Development
-                │
-                ▼
-       Full-Stack Development
-                │
-                ▼
-     Cloud & Enterprise Apps
-                │
-        ┌───────┴───────┐
-        ▼               ▼
- Oracle Fusion SCM    AI / LLM
-        │               │
-        └───────┬───────┘
-                ▼
-           Automation
-```
+**Languages**
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-# 🤝 Let's Connect
+**Frontend & Backend**
 
-I'm interested in connecting with **developers, engineers, and technology enthusiasts** who enjoy building useful products and exploring new technologies.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-### 💻 Interested In
+**Databases & Tools**
 
-* 💻 Software Development
-* 🌐 Full-Stack Development
-* ☕ Java Development
-* 🟨 JavaScript & Modern Web Technologies
-* ☁️ Cloud & Enterprise Applications
-* 🏢 Oracle Fusion Cloud
-* 🤖 AI / LLM Applications
-* 🔗 API Development & Integrations
-* 🌟 Open Source
-* 🤝 Technology Collaborations
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
----
+**AI & Document Intelligence**
+
+`RAG` · `LLM Applications` · `OCR` · `Semantic Search` · `ChromaDB` · `Sentence Transformers` · `Ollama`
+
+## 🚀 Projects
+
+### 🤖 AI Knowledge Assistant
+A document-based assistant designed to retrieve relevant information and answer questions using semantic search and LLM-based workflows.
+
+**Technologies:** Python · RAG · LLM · Vector Search
+
+### 🩺 Medical Prescription OCR & LLM Review
+An application focused on extracting text from prescription documents and exploring an AI-assisted review workflow.
+
+**Technologies:** Python · OCR · Document Processing · LLM
+
+### ✈️ Airline Management System
+A Java desktop application for managing flights, passengers, reservations, and booking operations.
+
+**Technologies:** Java · Java Swing · JDBC · MySQL
+
+### 🏨 Hotel Management System
+A desktop application for managing hotel operations, including customers, rooms, bookings, check-in/check-out, and employees.
+
+**Technologies:** Java · Java Swing · JDBC · MySQL
+
+### 🎓 Edu Hub
+A responsive educational website with a clean layout and simple navigation.
+
+**Technologies:** HTML · CSS
+
+### 🧪 Other Projects
+- **Bit-Matching Based Digital Watermarking:** Final-year MATLAB project on LSB-based image watermarking and image-quality evaluation using PSNR, MSE, NC, and SSIM.
+- **Plant Disease Detection:** Machine-learning and image-processing project for identifying plant diseases from images.
+- **Responsive E-Commerce Website:** Frontend project focused on responsive layouts and user-interface development.
+
+## 🏢 Oracle Fusion Cloud SCM
+
+I'm developing practical knowledge of Oracle Fusion Cloud Applications, with a focus on:
+
+- Inventory Management
+- Manufacturing
+- Procurement
+- Order Management
+- OTBI and reporting concepts
+- Oracle Integration Cloud (OIC) and REST APIs
+- Application Composer and Groovy scripting
+- Oracle AI Agent Studio and Redwood UX
+
+**Areas I'm interested in:** Enterprise Applications · Cloud · Automation · AI
+
+## 📖 What I'm Learning
+
+- Strengthening Java and JavaScript fundamentals
+- Building with React.js and Next.js
+- Learning backend development and REST API integration
+- Exploring AWS and cloud fundamentals
+- Developing practical AI / LLM applications
+- Deepening my Oracle Fusion SCM knowledge
+
+## 📈 GitHub Overview
 
 <div align="center">
 
-## 🚀 Learn • Build • Experiment • Improve
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=banti-j&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=banti-j&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 
-### ⭐ Thanks for visiting my profile!
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=banti-j&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 🎯 Goals for 2026
+
+- Build and publish useful, well-documented applications
+- Improve Java, JavaScript, and problem-solving skills
+- Grow as a frontend and backend developer
+- Build real-world API integrations
+- Strengthen cloud and DevOps fundamentals
+- Create practical AI-powered applications
+- Contribute to open-source projects
+
+## 🤝 Let's Connect
+
+I'm always interested in learning from other developers, sharing ideas, and collaborating on meaningful projects.
+
+- **GitHub:** [github.com/banti-j](https://github.com/banti-j)
+
+<div align="center">
+
+---
+
+### ✨ Learn · Build · Experiment · Improve
+
+*Thanks for stopping by!*
 
 </div>
